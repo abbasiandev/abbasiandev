@@ -14,7 +14,7 @@
 
 ### About Me
 
-Software engineer with 7+ years shipping production systems across mobile and backend — from Kotlin, Flutter, and KMM apps to async FastAPI and Ktor services running in production.
+Software engineer with 9+ years shipping production systems across mobile and backend — from Kotlin, Flutter, and KMM apps to async FastAPI and Ktor services running in production.
 
 - backend architecture end-to-end: designed WebSocket infrastructure delivering real-time updates across 100+ network nodes, and cut API response latency ~35% through async optimization
 - Built apps with **500K+ downloads** and published libraries on Maven Central
